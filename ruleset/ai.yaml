@@ -37,6 +37,9 @@ payload:
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFiX,meta.com
+  - DOMAIN-SUFFiX,metaaiusercontent.com
+  - DOMAIN-SUFFiX,ecto1usercontent.com
   - DOMAIN-SUFFIX,chat.openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,challenges.cloudflare.com
   - DOMAIN-SUFFIX,bing.com
