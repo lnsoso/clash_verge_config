@@ -130,6 +130,7 @@ payload:
   - DOMAIN-SUFFIX,fiftythree.com
   - DOMAIN-SUFFIX,fig.io
   - DOMAIN-SUFFIX,flexibits.com
+  - DOMAIN-SUFFIX,flzt.*
   - DOMAIN-SUFFIX,flgwls.com
   - DOMAIN-SUFFIX,flickr.com
   - DOMAIN-SUFFIX,fontawesome.com
@@ -198,6 +199,7 @@ payload:
   - DOMAIN-SUFFIX,livefilestore.com
   - DOMAIN-SUFFIX,llnwd.net
   - DOMAIN-SUFFIX,lvv2.com
+  - DOMAIN-SUFFIX,myfans.jp
   - DOMAIN-SUFFIX,macid.co
   - DOMAIN-SUFFIX,macromedia.com
   - DOMAIN-SUFFIX,macrumors.com
