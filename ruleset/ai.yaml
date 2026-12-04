@@ -55,6 +55,23 @@ payload:
   - DOMAIN-SUFFIX,suno-ai.org
   - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,huggingface.co
+  # Antigravity Core
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
+  # Google Authentication
+  - DOMAIN-SUFFIX,accounts.google.com
+  - DOMAIN-SUFFIX,oauth2.googleapis.com
+  # AI Orchestration
+  - DOMAIN-SUFFIX,businessaicode.googleapis.com
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+  # Gemini / Vertex AI
+  - DOMAIN-SUFFIX,aiplatform.googleapis.com
+  # Discovery Engine
+  - DOMAIN-SUFFIX,discoveryengine.googleapis.com
+  # US Regional Endpoints
+  - DOMAIN-SUFFIX,businessaicode.us.rep.googleapis.com
+  - DOMAIN-SUFFIX,aiplatform.us.rep.googleapis.com
+  - DOMAIN-SUFFIX,us-discoveryengine.googleapis.com
   - DOMAIN-KEYWORD,openai
   - DOMAIN-KEYWORD,cursor
   - DOMAIN-KEYWORD,antigravity
