@@ -76,6 +76,7 @@ payload:
   - DOMAIN-SUFFIX,oauth2.googleapis.com
   # AI Orchestration
   - DOMAIN-SUFFIX,businessaicode.googleapis.com
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
   - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
   # Gemini / Vertex AI
   - DOMAIN-SUFFIX,aiplatform.googleapis.com
